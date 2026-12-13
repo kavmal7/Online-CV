@@ -56,7 +56,7 @@ test('features CV research and recent experience with accessible landmarks', () 
   expect(screen.getByRole('contentinfo')).toBeInTheDocument();
   const work = screen.getByRole('region', { name: 'Selected work' });
   expect(within(work).getAllByRole('article')).toHaveLength(3);
-  expect(within(work).getByText('Manuscript in preparation')).toBeInTheDocument();
+  expect(within(work).getByText('Manuscript in preparation in collaboration with Oxtractor')).toBeInTheDocument();
   expect(screen.getByText('MSc Data Science & Machine Learning · UCL · 2026', { exact: true })).toBeInTheDocument();
   const experience = screen.getByRole('region', { name: 'Experience' });
   expect(within(experience).getAllByRole('heading', { level: 3 })[0]).toHaveTextContent('DNB');
