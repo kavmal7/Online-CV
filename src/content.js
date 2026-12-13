@@ -13,7 +13,7 @@ export const content = {
         'Hello and welcome to my portfolio! I recently completed an MSc in Data Science and Machine Learning at University College London, and have experience in development and applied artificial intelligence.',
         'Experienced in a variety of programming languages, but mainly Python. Well-versed with other related topics such as Deep Learning, Applied ML, Natural Language Processing, and Retrieval Augmented Generation, with experience in large-scale AI systems at large companies.',
       ],
-      location: 'From Bergen, Norway. Based in London.',
+      location: 'From Bergen, Norway.',
       projects: 'Explore my work', contact: 'Get in touch', print: 'Print this page',
       note: 'MSc Data Science & Machine Learning · UCL · 2026',
     },
