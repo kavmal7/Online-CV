@@ -1,12 +1,13 @@
 :root {
-  --paper: #f8fbff;
-  --surface: #ffffff;
-  --ink: #082754;
-  --muted: #52657c;
-  --accent: #075eac;
-  --bright: #168cff;
-  --line: #d9e3ee;
-  --tint: #eaf3fc;
+  --paper: #f7f6f3;
+  --surface: #fcfbf9;
+  --ink: #16191d;
+  --muted: #5d6268;
+  --accent: #1f5fa8;
+  --bright: #3b7fd9;
+  --line: #e2e0db;
+  --tint: #efede8;
+  --mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Consolas, monospace;
 }
 /* Explicit browser defaults preserve the portfolio's typography and spacing. */
 html {
@@ -33,7 +34,7 @@ body {
   box-sizing: border-box;
   border-width: 0;
   border-style: solid;
-  border-color: #e2e8f0;
+  border-color: var(--line);
   overflow-wrap: break-word;
 }
 :where(h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd) { margin: 0; }
@@ -56,7 +57,7 @@ img { max-width: 100%; height: auto; border-style: none; }
 details { display: block; }
 summary { display: list-item; }
 #root { min-height: 100vh; }
-::selection { background: #cce6ff; color: var(--ink); }
+::selection { background: #d6e3f3; color: var(--ink); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 button, a, summary { -webkit-tap-highlight-color: transparent; }
 button { font: inherit; }

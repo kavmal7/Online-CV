@@ -10,12 +10,12 @@ export const content = {
     hero: {
       eyebrow: 'Data Science · Machine Learning',
       intro: [
-        'Hello and welcome to my portfolio! I am an MSc Data Science and Machine Learning student at University College London with experience in development and applied artificial intelligence.',
+        'Hello and welcome to my portfolio! I recently completed an MSc in Data Science and Machine Learning at University College London, and have experience in development and applied artificial intelligence.',
         'Experienced in a variety of programming languages, but mainly Python. Well-versed with other related topics such as Deep Learning, Applied ML, Natural Language Processing, and Retrieval Augmented Generation, with experience in large-scale AI systems at large companies.',
       ],
       location: 'From Bergen, Norway. Based in London.',
       projects: 'Explore my work', contact: 'Get in touch', print: 'Print this page',
-      note: 'MSc Data Science & Machine Learning · UCL · Expected September 2026',
+      note: 'MSc Data Science & Machine Learning · UCL · 2026',
     },
     projects: {
       title: 'Selected work', intro: 'Three projects in how AI systems learn, reason, and use evidence.',
@@ -26,7 +26,7 @@ export const content = {
           description: 'Three studies on literature screening, evidence synthesis, and grounded hypothesis formulation.',
           contribution: 'Designed workflows and evaluations spanning active learning, RAG, knowledge graphs, and agents, with checks for provenance, leakage, robustness, and computational cost.',
           outcome: 'Greater retrieval and agentic complexity did not show clear improvements. Evidence selection and provenance were key to reliability.',
-          tags: ['RAG', 'LLM evaluation', 'Agentic AI'], status: 'Manuscript in preparation', diagram: ['Literature', 'Evidence', 'Evaluation'] },
+          tags: ['RAG', 'LLM evaluation', 'Agentic AI'], status: 'Manuscript in preparation in collaboration with Oxtractor', diagram: ['Literature', 'Evidence', 'Evaluation'] },
         { id: 'mule', title: 'MuLE: Multilingual Language Equilibrium', kind: 'Group research project · UCL · 2026',
           description: 'Investigating DPO as a lower-cost alternative to GRPO for multilingual reasoning.',
           contribution: 'Developed a consensus-based preference-pair pipeline with dynamic pivot-language selection. Fine-tuned and evaluated a 1.5B-parameter model using QLoRA, Hugging Face, Unsloth, and Azure ML.',
@@ -60,7 +60,7 @@ export const content = {
     education: {
       title: 'Education',
       items: [
-        { institution: 'University College London', location: 'London, UK', degree: 'MSc Data Science and Machine Learning', date: '2025 – 2026', status: 'Expected September 2026', description: 'Bayesian deep learning, reinforcement learning, machine vision, statistical NLP, and open-endedness and general intelligence.' },
+        { institution: 'University College London', location: 'London, UK', degree: 'MSc Data Science and Machine Learning', date: '2025 – 2026', status: 'Completed', description: 'Bayesian deep learning, reinforcement learning, machine vision, statistical NLP, and open-endedness and general intelligence.' },
         { institution: 'University of Bergen', location: 'Bergen, Norway', degree: 'BSc Data Science', date: '2021 – 2024', status: 'Completed', description: 'Machine learning, deep learning, algorithms, databases, software development, and the mathematical foundations of data science.' },
       ],
       note: 'References and transcripts available on request.',
@@ -88,12 +88,12 @@ export const content = {
     hero: {
       eyebrow: 'Datavitenskap · Maskinlæring',
       intro: [
-        'Hei og velkommen til porteføljen min! Jeg er masterstudent i datavitenskap og maskinlæring ved University College London, med erfaring innen programvareutvikling og anvendt kunstig intelligens.',
+        'Hei og velkommen til porteføljen min! Jeg har nylig fullført en master i datavitenskap og maskinlæring ved University College London, og har erfaring innen programvareutvikling og anvendt kunstig intelligens.',
         'Jeg har erfaring med flere programmeringsspråk, først og fremst Python. Jeg er kjent med dyp læring, anvendt maskinlæring, natural language processing og retrieval-augmented generation (RAG), samt erfaring med KI-systemer i stor skala hos store firmaer.',
       ],
       location: 'Fra Bergen. Bosatt i London.',
       projects: 'Se prosjektene mine', contact: 'Ta kontakt', print: 'Skriv ut siden',
-      note: 'Master i datavitenskap og maskinlæring · UCL · Forventet fullført september 2026',
+      note: 'Master i datavitenskap og maskinlæring · UCL · 2026',
     },
     projects: {
       title: 'Utvalgte prosjekter', intro: 'Tre prosjekter om hvordan KI-systemer lærer, resonnerer og bruker kunnskapsgrunnlag.',
@@ -138,7 +138,7 @@ export const content = {
     education: {
       title: 'Utdanning',
       items: [
-        { institution: 'University College London', location: 'London, Storbritannia', degree: 'Master i datavitenskap og maskinlæring', date: '2025 – 2026', status: 'Forventet fullført september 2026', description: 'Bayesiansk dyp læring, forsterkende læring, maskinsyn, statistisk NLP, åpen læring og generell intelligens.' },
+        { institution: 'University College London', location: 'London, Storbritannia', degree: 'Master i datavitenskap og maskinlæring', date: '2025 – 2026', status: 'Fullført', description: 'Bayesiansk dyp læring, forsterkende læring, maskinsyn, statistisk NLP, åpen læring og generell intelligens.' },
         { institution: 'Universitetet i Bergen', location: 'Bergen', degree: 'Bachelor i datavitenskap', date: '2021 – 2024', status: 'Fullført', description: 'Maskinlæring, dyp læring, algoritmer, databaser, systemutvikling og det matematiske grunnlaget for datavitenskap.' },
       ],
       note: 'Referanser og karakterutskrifter er tilgjengelige på forespørsel.',

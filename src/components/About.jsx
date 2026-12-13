@@ -1,4 +1,4 @@
-const logo = `${import.meta.env.BASE_URL}km-logo.png`;
+const logo = `${import.meta.env.BASE_URL}km-logo.svg`;
 
 export default function About({ copy }) {
   return (
